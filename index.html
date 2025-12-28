@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>EPIC ROLEPLAY — Origin Gate</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loader">
+  <span>EPIC ORIGIN GATE</span>
+</div>
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+  <!-- Video Background -->
+  <video autoplay muted loop playsinline class="hero-video">
+    <source src="assets/video/hero.mp4" type="video/mp4">
+  </video>
+
+  <!-- Overlay -->
+  <div class="overlay"></div>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="status">
+      <span class="dot online"></span>
+      <span id="status-text">RP ONLINE</span>
+    </div>
+
+    <div class="lang">
+      <button onclick="setLang('en')">EN</button>
+      <button onclick="setLang('fr')">FR</button>
+    </div>
+  </div>
+
+  <!-- Content -->
+  <div class="hero-content">
+
+    <h1 class="title">
+      EPIC ROLEPLAY
+      <span>The Origin of True RedM Roleplay in Morocco</span>
+    </h1>
+
+    <div class="typewriter" id="hero-text"></div>
+
+    <div class="actions">
+        <a href="about.html" class="btn primary">
+        <i data-lucide="compass"></i>
+        ENTER THE EPIC UNIVERSE
+      </a>
+
+      <a href="https://discord.gg/DW2r8d4u" target="_blank" class="btn secondary">
+        <i data-lucide="message-circle"></i>
+        JOIN OUR DISCORD
+      </a>
+    </div>
+
+  </div>
+
+  <!-- Morocco Map -->
+  <img src="assets/images/morocco-map.png" class="map" alt="Morocco Map">
+
+  <!-- Footer Wisdom -->
+  <div class="wisdom">
+    EPIC is built on respect, ruled by law, and driven by vision.
+  </div>
+
+</section>
+
+<script src="js/main.js"></script>
+<script>
+  lucide.createIcons();
+</script>
+
+</body>
+</html>
